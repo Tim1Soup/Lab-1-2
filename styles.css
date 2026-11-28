@@ -1,0 +1,33 @@
+body {
+    background-color: black;
+    font-size: large;
+    color: darkorange;
+    margin: 1cm;
+    .content {
+        display:flex;
+        gap: 20px;
+        margin: 40px auto;
+        max-width: 1000px;
+    }
+    .content-left {
+        width: 55%;
+        background-color: indigo;
+        margin: 0 5px;
+        padding: 20px;
+        border-radius: 15px;
+    }
+    .content-right {
+        width: 38%;
+        background-color: gray;
+        padding: 20px;
+        margin: 0 10px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+    }
+    .photka {
+        width: 100%;
+        max-width: 600px;
+        border-radius: 10px;
+    }
+}
